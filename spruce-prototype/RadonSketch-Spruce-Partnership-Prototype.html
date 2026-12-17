@@ -1231,7 +1231,7 @@ const CONFIG = {
     tags: ["USA", "Residential", "Basement"],
     task:
       "A homeowner's 48-hour test shows up to 9.4 pCi/L in a finished basement (EPA action level: 4.0 pCi/L). Using the diagnostic readings already on the plan, design an active soil depressurization system that meets ANSI/AARST SGM-SF, resolve any compliance warnings, and submit your report.",
-    practise: [
+    practice: [
       "Interpreting test-point readings and sub-slab PFE data",
       "Placing a suction point, routing pipe and positioning the fan",
       "Resolving live ANSI/AARST compliance warnings",
@@ -1345,7 +1345,7 @@ const NOTES = {
   lab: {
     title: "A6 · Practice Lab step",
     points: [
-      "Explains the task, what's practised and how long it takes.",
+      "Explains the task, what's practiced and how long it takes.",
       "A ready-made practice project is already waiting — one tap to open.",
       "Practice projects don't count toward plan limits and can't be sent to clients.",
     ],
@@ -1418,13 +1418,13 @@ const STORY = [
     },
   },
   {
-    title: "Practise: review the diagnostics",
+    title: "Practice: review the diagnostics",
     caption: "Test points and readings are already on the Diagnostic floor plan, so the learner can focus on reading the data.",
     focus: "app", scroll: "submission",
     set: (s) => { s.app.screen = "pp-diag"; s.app.toast = null; },
   },
   {
-    title: "Practise: design and fix compliance",
+    title: "Practice: design and fix compliance",
     caption: "In Radon Builder the learner places the suction point, pipe and fan. Live ANSI/AARST checks flag the exhaust as too close to a window, and the learner fixes it.",
     focus: "app", scroll: "submission",
     set: (s) => { s.app.screen = "pp-build"; s.app.fixed = true; s.app.toast = "Exhaust moved: 23 ft from nearest opening"; },
@@ -1782,7 +1782,7 @@ const SCREENS = {
     const promo = a.promo && !a.practiceReady ? `
       <div class="promo" data-action="tab" data-arg="courses">
         <span class="promo-ic">${ic("grad", 22)}</span>
-        <span class="promo-txt"><b>New: Courses in RadonSketch</b><small>Earn CE credits from ${P.name} and practise on real-world projects.</small></span>
+        <span class="promo-txt"><b>New: Courses in RadonSketch</b><small>Earn CE credits from ${P.name} and practice on real-world projects.</small></span>
         ${ic("chev-right", 18)}
       </div>` : "";
     return {
@@ -1949,7 +1949,7 @@ const SCREENS = {
           ${submitted ? `<div class="lab-status">${ic("check", 15)} Submitted · ${a.approved ? "approved" : "in review"}</div>` : ""}
         </div>
         <h3>Your task</h3><p class="body-p">${PP.task}</p>
-        <h3>What you'll practise</h3><ul class="checks">${PP.practise.map((x) => `<li>${ic("check", 16)}${x}</li>`).join("")}</ul>
+        <h3>What you'll practice</h3><ul class="checks">${PP.practice.map((x) => `<li>${ic("check", 16)}${x}</li>`).join("")}</ul>
         <h3>Steps</h3>
         <ol class="steps">
           <li><b>Review the diagnostic floor plan</b><small>Test points and readings are already placed.</small></li>
@@ -2290,7 +2290,7 @@ function portalLessonContent(p) {
     <p class="p-lead">Apply what you learned in Lessons 1–2 to a realistic sample home. You'll work in the RadonSketch mobile app, then submit your design report here.</p>
     <div class="p-lab-grid">
       <div class="p-lab-left">
-        <div class="p-card"><h4>What you'll practise</h4><ul class="p-ul">${PP.practise.map((x) => `<li>${ic("check", 15)}${x}</li>`).join("")}</ul>
+        <div class="p-card"><h4>What you'll practice</h4><ul class="p-ul">${PP.practice.map((x) => `<li>${ic("check", 15)}${x}</li>`).join("")}</ul>
           <div class="p-est">${ic("clock", 16)} Estimated time: <b>45 minutes</b> · graded by your instructor</div></div>
         <div class="p-card"><h4>How it works</h4>
           <ol class="p-steps">
